@@ -42,6 +42,7 @@ from tf2_ros.buffer import Buffer
 
 
 class PickAndPlaceTf(Node):
+
     def __init__(self):
         super().__init__('pick_and_place_tf')
         self.logger = self.get_logger()

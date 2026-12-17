@@ -24,6 +24,7 @@ setup(
     maintainer_email='shop@rt-net.jp',
     description='python examples of CRANE+ V2 ROS package',
     license='Apache License 2.0',
+    extras_require={'test': ['pytest']},
     entry_points={
         'console_scripts': [
             'aruco_detection = crane_plus_examples_py.aruco_detection:main',
